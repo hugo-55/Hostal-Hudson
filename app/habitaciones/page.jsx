@@ -27,7 +27,7 @@ const HABITACIONES_LD = {
       image: `${SITE_URL}${r.img}`,
       amenityFeature: [
         { '@type': 'LocationFeatureSpecification', name: 'Baño privado' },
-        { '@type': 'LocationFeatureSpecification', name: 'Chapa electrónica con clave' },
+        { '@type': 'LocationFeatureSpecification', name: 'Cerradura electrónica con clave' },
       ],
       containedInPlace: { '@id': BUSINESS_ID },
     },

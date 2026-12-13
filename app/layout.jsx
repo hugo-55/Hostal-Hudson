@@ -75,7 +75,7 @@ export default function RootLayout({ children }) {
       { '@type': 'LocationFeatureSpecification', name: 'Desayuno incluido' },
       { '@type': 'LocationFeatureSpecification', name: 'Estacionamiento' },
       { '@type': 'LocationFeatureSpecification', name: 'Recepción 24 h' },
-      { '@type': 'LocationFeatureSpecification', name: 'Chapa electrónica con clave' },
+      { '@type': 'LocationFeatureSpecification', name: 'Cerradura electrónica con clave' },
     ],
   };
   // El FAQPage se emite en app/reservas/page.jsx: Google exige que el texto

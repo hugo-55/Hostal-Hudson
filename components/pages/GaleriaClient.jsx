@@ -20,8 +20,8 @@ const HOSTAL = [
   { src: '/img/hostal-familiar-01.jpg', alt: 'Habitación familiar con una cama de dos plazas y una de una plaza' },
   { src: '/img/hostal-familiar-02.jpg', alt: 'Habitación familiar con camas para tres personas' },
   { src: '/img/hostal-bano-01.jpg', alt: 'Baño privado con ducha, lavamanos e inodoro en Hostal Hudson' },
-  { src: '/img/hostal-pasillo-01.jpg', alt: 'Pasillo de Hostal Hudson con puertas de madera y chapas electrónicas' },
-  { src: '/img/hostal-pasillo-02.jpg', alt: 'Detalle de la chapa electrónica de una habitación' },
+  { src: '/img/hostal-pasillo-01.jpg', alt: 'Pasillo de Hostal Hudson con puertas de madera y cerraduras electrónicas' },
+  { src: '/img/hostal-pasillo-02.jpg', alt: 'Detalle de la cerradura electrónica de una habitación' },
   { src: '/img/hostal-rio-01.jpg', alt: 'Vista del río Aysén y los cerros desde Hostal Hudson' },
   { src: '/img/gal-hostal-exterior1.jpg', alt: 'Fachada y letrero de madera de Hostal Hudson' },
 ];
